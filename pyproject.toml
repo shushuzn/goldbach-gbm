@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gbm"
+version = "0.1.0"
+description = "Goldbach 引理仓库/证明流程管理：设备可行性、选题排序、带计时的构建与裁决追踪"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+gbm = "gbm.cli:main"
+
+[tool.setuptools]
+packages = ["gbm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

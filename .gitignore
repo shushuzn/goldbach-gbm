@@ -1,0 +1,17 @@
+# 缓存与运行时状态
+.gbm/
+out/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.workbuddy/
+
+# 题单快照：只保留测试用的 work/board.json
+work/*.raw
+work/board2.json
+work/open_short.txt
+work/pairs.tsv
+
+# 本地 checkout 与凭据
+goldbach-work/
+.env
